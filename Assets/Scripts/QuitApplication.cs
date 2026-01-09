@@ -1,0 +1,26 @@
+using UnityEngine;
+
+public class QuitApplication : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        Quit();
+    }
+
+    void Quit()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            Application.Quit();
+            Debug.Log("Esc");
+        }
+
+    }
+}
