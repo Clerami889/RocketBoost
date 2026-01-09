@@ -25,6 +25,5 @@ Precision, timing, and control are key — one wrong move and you’ll drift off
 ## 📷 Screenshots
 
 
-```markdown
 ![Gameplay Screenshot](screenshots/Game1.png)
 ![Gameplay Screenshot](screenshots/Game2.png)
