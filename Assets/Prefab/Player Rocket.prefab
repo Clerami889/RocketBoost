@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5531285823092820757}
   - component: {fileID: 4039893853237995210}
-  - component: {fileID: 7794840273635437966}
+  - component: {fileID: 4009549537688388011}
   m_Layer: 0
   m_Name: Spot Light
   m_TagString: Untagged
@@ -98,7 +98,7 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &7794840273635437966
+--- !u!114 &4009549537688388011
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -267,7 +267,7 @@ MonoBehaviour:
       m_Action: Rotation
       m_Flags: 8
     m_Flags: 0
-  thrustForce: 1500
+  thrustForce: 1400
   rotationForce: 145
   mainEngineSound: {fileID: 8300000, guid: 10daf6e99d59acd4bb1493ab099144a7, type: 3}
   mainEngineParticles: {fileID: 3944406809285412763}
@@ -554,7 +554,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5504735294317617407}
   - component: {fileID: 8084477969102294405}
-  - component: {fileID: 3080719800562034107}
+  - component: {fileID: 2696917847063710098}
   m_Layer: 0
   m_Name: Point Light
   m_TagString: Untagged
@@ -642,7 +642,7 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &3080719800562034107
+--- !u!114 &2696917847063710098
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
